@@ -12,7 +12,6 @@ const nextConfig = {
     removeConsole: process.env.NODE_ENV === 'production',
   },
   trailingSlash: false,
-  output: 'standalone',
 };
 
 export default nextConfig;
